@@ -1,3 +1,11 @@
+## 0.3.5
+
+Flutter 3.50 deprecated `package:flutter/material.dart` in favour of the
+separate `material_ui` package, and the analyzer reports that on every import.
+This package keeps the bundled import, with the notice silenced, because
+`material_ui` needs Flutter 3.47 and moving to it would drop everyone between
+3.27 and there. No behaviour changes.
+
 ## 0.3.4
 
 The pub.dev description and topics now use the words people search for. No code changes.

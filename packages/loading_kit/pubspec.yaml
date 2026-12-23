@@ -4,7 +4,7 @@ description: >-
   reveal, minimum display time, reference counting, cancellation, and themed
   presets.
 
-version: 0.3.4
+version: 0.3.5
 repository: https://github.com/devShakib015/flutter_packages
 issue_tracker: https://github.com/devShakib015/flutter_packages/issues
 documentation: https://github.com/devShakib015/flutter_packages/tree/HEAD/packages/loading_kit
